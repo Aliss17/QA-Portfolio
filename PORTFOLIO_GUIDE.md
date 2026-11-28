@@ -1,4 +1,4 @@
-# How to complete and publish this QA portfolio
+
 
 ## 1. Personalize the repository
 
@@ -41,16 +41,4 @@ Create two public repositories, for example:
 
 Upload the contents of the corresponding project folders. Keep the root portfolio README as an overview if you prefer one combined repository.
 
-## 6. Interview preparation
 
-Be ready to explain:
-- Why you selected each test scenario.
-- How you chose test data.
-- Difference between severity and priority.
-- How you reproduce and document a defect.
-- Difference between positive and negative testing.
-- Difference between UI testing and API testing.
-- What each Postman assertion validates.
-- What your SQL queries prove.
-
-Only claim skills and work you can demonstrate.
