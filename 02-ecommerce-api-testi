@@ -1,0 +1,13 @@
+
+Test Case ID,Module,Test Scenario,HTTP Method,Endpoint,Expected Status,Actual Status,Expected Result,Actual Result,Test Status
+API-001,Products,Get all products,GET,{{baseUrl}}/products,200,200,Products list should be returned,Valid JSON and products array returned,Passed
+API-002,Products,Get product by valid ID,GET,{{baseUrl}}/products/1,200,200,Product details should be returned,Product ID 1 and title returned correctly,Passed
+API-003,Products,Get product with invalid ID,GET,{{baseUrl}}/products/99999,404,404,Product not found response should be returned,HTTP 404 returned,Passed
+API-004,Products,Search products by keyword,GET,{{baseUrl}}/products/search?q=phone,200,200,Matching products should be returned,HTTP 200 and products array returned,Passed
+API-005,Cart,Add product to cart,POST,{{baseUrl}}/carts/add,201,201,Cart should be created,HTTP 201 and cart details returned,Passed
+API-006,Cart,Update existing cart,PUT,{{baseUrl}}/carts/1,200,200,Cart should be updated,HTTP 200 and product quantity updated,Passed
+API-007,Cart,Delete existing cart,DELETE,{{baseUrl}}/carts/1,200,200,Cart should be marked as deleted,HTTP 200 and isDeleted true returned,Passed
+API-008,Authentication,Login with valid credentials,POST,{{baseUrl}}/auth/login,200,200,Access and refresh tokens should be returned,HTTP 200 and authentication tokens returned,Passed
+API-009,Authentication,Login with invalid credentials,POST,{{baseUrl}}/auth/login,400,400,Error response should be returned,HTTP 400 and error message returned,Passed
+API-010,Authentication,Access protected endpoint with token,GET,{{baseUrl}}/auth/me,200,200,Authenticated user details should be returned,HTTP 200 and authenticated user information returned,Passed
+
