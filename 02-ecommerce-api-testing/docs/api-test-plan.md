@@ -15,7 +15,8 @@ Validate key endpoints of the DummyJSON practice API and verify response status,
 `https://dummyjson.com`
 
 ## Environment
--Test date: 
--Postman version:
--OS: 
+- **API Platform:** DummyJSON
+- **Testing Tool:** Postman
+- **Testing Type:** Functional API Testing
+- **Execution Date:** 27 November 2026
 
