@@ -15,7 +15,7 @@ Validate key endpoints of the DummyJSON practice API and verify response status,
 `https://dummyjson.com`
 
 ## Environment
--Test date
--Postman version
--OS 
+-Test date: 
+-Postman version:
+-OS: 
 
