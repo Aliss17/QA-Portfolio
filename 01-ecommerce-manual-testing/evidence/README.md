@@ -6,10 +6,10 @@ Filenames:
 - TC001-valid-login
  <img width="1862" height="842" alt="TC001-" src="https://github.com/user-attachments/assets/f8d7b272-68ba-41cf-beed-b059bd8f92af" />
 
-- Tc-locked out
+- TC002-invalid login
   <img width="1460" height="478" alt="TC002" src="https://github.com/user-attachments/assets/bfe8f702-a56b-4c01-b720-629b9fc09244" />
 
-- TC-add-product-to-cart
+- TC012-Sorting products(z to A)
   <img width="1856" height="807" alt="TC012" src="https://github.com/user-attachments/assets/3d3ac4d1-8502-4ffe-a55f-8e95048dd234" />
 
 - TC-order-confirmation
