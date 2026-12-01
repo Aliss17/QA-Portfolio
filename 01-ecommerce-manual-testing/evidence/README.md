@@ -12,8 +12,8 @@ Filenames:
 - TC012-Sorting products(z to A)
   <img width="1856" height="807" alt="TC012" src="https://github.com/user-attachments/assets/3d3ac4d1-8502-4ffe-a55f-8e95048dd234" />
 
-- TC-order-confirmation
-  <img width="1015" height="657" alt="TC-order-confirmation" src="https://github.com/user-attachments/assets/4a25a263-5e66-46e7-ac03-596e41578e96" />
+- TC028-order-confirmation
+ <img width="1413" height="676" alt="finish" src="https://github.com/user-attachments/assets/b5399af7-3749-4758-a6a4-0a7f4893fdb0" />
 
 - `BUG-001-reproduction.png`
 
