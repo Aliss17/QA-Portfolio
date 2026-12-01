@@ -15,6 +15,7 @@ Filenames:
 - TC028-order-confirmation
  <img width="1413" height="676" alt="finish" src="https://github.com/user-attachments/assets/b5399af7-3749-4758-a6a4-0a7f4893fdb0" />
 
-- `BUG-001-reproduction.png`
+- `BUG-001-Product-sorting-Error
+  <img width="1756" height="867" alt="Bug001" src="https://github.com/user-attachments/assets/849a016b-e4c6-432c-a60d-249ba7518d75" />
 
 
