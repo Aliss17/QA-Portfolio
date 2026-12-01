@@ -4,13 +4,13 @@ Screenshots or recordings here.
 
 Filenames:
 - TC001-valid-login
-  <img width="1847" height="798" alt="Tc-login" src="https://github.com/user-attachments/assets/66f57dc3-d317-401e-9c2b-8893cd7fd608" />
+ <img width="1862" height="842" alt="TC001-" src="https://github.com/user-attachments/assets/f8d7b272-68ba-41cf-beed-b059bd8f92af" />
 
 - Tc-locked out
-  <img width="1571" height="437" alt="Tc-locked out" src="https://github.com/user-attachments/assets/1bc063d8-6b2d-4a81-97e3-8e1a69421abc" />
+  <img width="1460" height="478" alt="TC002" src="https://github.com/user-attachments/assets/bfe8f702-a56b-4c01-b720-629b9fc09244" />
 
 - TC-add-product-to-cart
-  <img width="1848" height="778" alt="TC-add-product-to-cart" src="https://github.com/user-attachments/assets/5cef6b63-4d9a-4aa7-a839-91be9904dfff" />
+  <img width="1856" height="807" alt="TC012" src="https://github.com/user-attachments/assets/3d3ac4d1-8502-4ffe-a55f-8e95048dd234" />
 
 - TC-order-confirmation
   <img width="1015" height="657" alt="TC-order-confirmation" src="https://github.com/user-attachments/assets/4a25a263-5e66-46e7-ac03-596e41578e96" />
